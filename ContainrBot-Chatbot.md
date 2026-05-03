@@ -17,6 +17,10 @@ The following secret is required:
 |------|----------|-------------|
 | bot-token | Yes | The token the ContainrBot chatbot will use to access the chat service |
 
+## Retrieving a Discord Bot Token
+
+To retrieve a Discord bot token, please follow the directions from the Discord .NET library we use, NetCord. [Step 1: Setting Up Your Discord Bot on the Discord Developer Portal](https://netcord.dev/guides/getting-started/making-a-bot.html?tabs=generic-host#step-1-setting-up-your-discord-bot-on-the-discord-developer-portal) provides guidance for retrieving a Discord bot token.
+
 # Example docker-compose.yaml:
 ```
 services:
