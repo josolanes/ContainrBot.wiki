@@ -8,7 +8,7 @@ services:
     image: ghcr.io/josolanes/containrbot/containrbot:latest
     environment:
       CHATBOT: discord
-      CONTAINRBOTAPI_BASEURL: containerbotapi
+      CONTAINRBOTAPI_BASEURL: "http://containrbotapi:8080/"
     secrets:
       - bot-token
           
