@@ -1,6 +1,6 @@
 # What Is The ContainrBot Chatbot?
 
-The ContainrBot chatbot is how users interact with ContainrBot via the configured chat service (Discord, etc.).
+The ContainrBot chatbot is how users interact with ContainrBot via the configured chat service (Discord, Slack, etc.).
 
 # Configuration
 
