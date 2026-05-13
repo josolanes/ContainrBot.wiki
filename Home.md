@@ -1,6 +1,6 @@
 # What is ContainrBot?
 
-Basic container management requires terminal access or access to a restricted orchestrator-specific web app. ContainrBot enables container management via a configured chat system (Discord, etc) for a configured container orchestrator (Docker, Kubernetes) for a provided list of containers. This enables easy, secure access to a subset of container by adding users to a chat channel with ContainrBot chatbot access.
+Basic container management requires terminal access or access to a restricted orchestrator-specific web app. ContainrBot enables container management via a configured chat system (Discord, Slack, etc) for a configured container orchestrator (Docker, Kubernetes) for a provided list of containers. This enables easy, secure access to a subset of container by adding users to a chat channel with ContainrBot chatbot access.
 
 ### History of ContainrBot
 
