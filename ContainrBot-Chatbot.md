@@ -8,8 +8,8 @@ The following environment variables are supported by the ContainrBot chatbot:
 
 | Name | Required | Description |
 |------|----------|-------------|
-| CHATBOT | Yes | The chat service the chatbot should use (Discord, etc.) |
-| CONTAINRBOTAPI_BASEURL | Yes | The internal address to your ContainrBotApi instance |
+| CHATBOT | Yes | The chat service the chatbot should use (`Discord`, `Slack`, etc.) |
+| CONTAINRBOTAPI_BASEURL | Yes | The internal address to your ContainrBotApi instance (`http://containrbotapi:8080/` or otherwise) |
 
 The following secret is required:
 
@@ -17,9 +17,28 @@ The following secret is required:
 |------|----------|-------------|
 | bot-token | Yes | The token the ContainrBot chatbot will use to access the chat service |
 
-## Retrieving a Discord Bot Token
+## Discord: Retrieving a Bot Token
 
-To retrieve a Discord bot token, please follow the directions from the Discord .NET library we use, NetCord. [Step 1: Setting Up Your Discord Bot on the Discord Developer Portal](https://netcord.dev/guides/getting-started/making-a-bot.html?tabs=generic-host#step-1-setting-up-your-discord-bot-on-the-discord-developer-portal) provides guidance for retrieving a Discord bot token.
+To retrieve a Discord bot token, please follow the directions from the Discord .NET library we use, NetCord. [Step 1: Setting Up Your Discord Bot on the Discord Developer Portal](https://netcord.dev/guides/getting-started/making-a-bot.html?tabs=generic-host#step-1-setting-up-your-discord-bot-on-the-discord-developer-portal) provides guidance for retrieving a Discord bot token to be used in the `bot-token` secret
+
+## Slack: Chatbot setup
+1. Create a [Slack App](https://api.slack.com/apps) from scratch
+    1. Go to Settings -> Basic Information -> App-Level Tokens
+    2. Generate a token with scope `connections:write` to enable WebSocket support
+2. Enable Socket Mode
+    1. Go to Settings -> Socket Mode
+    2. Toggle `Enable Socket Mode` to On
+3. Configure Permissions and Subscriptions
+    1. Go to Features -> OAuth & Permissions
+    2. Add the following Bot Token Scopes:
+        1. `app_mentions:read` to receive mentions
+        2. `channels:join` to join channels
+        3. `chat:write` to send messages
+    3. Go to Features -> Slash Commands
+        1. Create New Command with Name of `/containr` or what you'd like to use to activate the bot
+4. Install App and Get Tokens
+    1. Go to OAuth & Permissions and click Install to Workspace. Select your workspace
+    2. Copy the Bot User OAuth Token (`xorb-...`) to be used in the `bot-token` secret
 
 # Example docker-compose.yaml:
 ```
