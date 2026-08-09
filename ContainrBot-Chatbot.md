@@ -10,6 +10,7 @@ The following environment variables are supported by the ContainrBot chatbot:
 |------|----------|-------------|
 | CHATBOT | Yes | The chat service the chatbot should use (`Discord`, `Slack`, etc.) |
 | CONTAINRBOTAPI_BASEURL | Yes | The internal address to your ContainrBotApi instance (`http://containrbotapi:8080/` or otherwise) |
+| CHAT_SERVICE_URL | No | An environment variable to set the URL for local chat services |
 
 The following secret is required:
 
@@ -39,6 +40,11 @@ To retrieve a Discord bot token, please follow the directions from the Discord .
 4. Install App and Get Tokens
     1. Go to OAuth & Permissions and click Install to Workspace. Select your workspace
     2. Copy the Bot User OAuth Token (`xorb-...`) to be used in the `bot-token` secret
+
+## Haven: Chatbot setup
+To setup your chatbot in Haven, follow the directions in the [Haven.DotNet](https://github.com/josolanes/Haven.DotNet#haven-bot-setup), the library used in `ContainrBot` for interacting with Haven.
+
+NOTE: Haven also requires a callback url to function so you will also need to expose your ContainrBot instance. This is detailed in the Haven directions linked above
 
 # Example docker-compose.yaml:
 ```
