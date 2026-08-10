@@ -11,6 +11,7 @@ The following environment variables are supported by the ContainrBot chatbot:
 | CHATBOT | Yes | The chat service the chatbot should use (`Discord`, `Slack`, etc.) |
 | CONTAINRBOTAPI_BASEURL | Yes | The internal address to your ContainrBotApi instance (`http://containrbotapi:8080/` or otherwise) |
 | CHAT_SERVICE_URL | No | An environment variable to set the URL for local chat services |
+| WEBHOOK_SECRET | No | A webhook secret for callback URL HMAC verification |
 
 The following secret is required:
 
